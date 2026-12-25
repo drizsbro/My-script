@@ -40,7 +40,7 @@ local Window = Rayfield:CreateWindow({
 local Tab = Window:CreateTab("Slap Aura", 4483362458) -- Title, Image
 
 local Button = Tab:CreateButton({
-   Name = "Get 0 cooldown slap aura",
+   Name = "this is over a year old dont use this is probalby not gonna work",
    Callback = function()
    -- https://scriptblox.com/script/UPDATE-Slap-Battles-Slap-aura-OP-script-43368
 
@@ -56,21 +56,21 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/Yuna-ux/Slap-battles/
 local Tab = Window:CreateTab("Misc", 4483362458) -- Title, Image
 
 local Button = Tab:CreateButton({
-   Name = "Edgelord CREDITS TO INCOGNITO SCRIPTS",
+   Name = "not useable",
    Callback = function()
    loadstring(game:HttpGet("https://raw.githubusercontent.com/IncognitoScripts/SlapBattles/main/Edgelord", true))()
    end,
 })
 
 local Button = Tab:CreateButton({
-   Name = "get all badges",
+   Name = "no",
    Callback = function()
    loadstring(game:HttpGet("https://raw.githubusercontent.com/IncognitoScripts/SlapBattles/refs/heads/main/InstantGloves"))()
    end,
 })
 
 local Button = Tab:CreateButton({
-   Name = "Obtain Scythe credits to the owner",
+   Name = "not useable",
    Callback = function()
    --[[
     Made By drizOn YouTube
@@ -88,21 +88,21 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/Yuna-ux/Slap-battles/
 })
 
 local Button = Tab:CreateButton({
-   Name = "Get Slasher",
+   Name = "code rotted",
    Callback = function()
    loadstring(game:HttpGet("https://raw.githubusercontent.com/IncognitoScripts/SlapBattles/main/AutoSlasher", true))()
    end,
 })
 
 local Button = Tab:CreateButton({
-   Name = "Get new Reflect Glove",
+   Name = "patched",
    Callback = function()
    loadstring(game:HttpGet("https://raw.githubusercontent.com/IncognitoScripts/SlapBattles/main/InstantReflect", true))()
    end,
 })
 
 local Button = Tab:CreateButton({
-   Name = "Auto Tycoon Clicker",
+   Name = "code rotted",
    Callback = function()
    loadstring(game:HttpGet("https://raw.githubusercontent.com/IncognitoScripts/SlapBattles/main/TycoonClicker", true))()
    end,
@@ -113,7 +113,7 @@ local MiscTab = Window:CreateTab("emotes", nil)
 local MiscSection = MiscTab:CreateSection("slap battles emotes")
 
 local PushButton = MiscTab:CreateButton({
-	Name = "Push Animation (RESET TO STOP)",
+	Name = "null",
 	Callback = function()
 		local player = game.Players.LocalPlayer
 		local character = player.Character or player.CharacterAdded:Wait()
@@ -130,7 +130,7 @@ local PushButton = MiscTab:CreateButton({
 	end,
 })
 local StartButton = MiscTab:CreateButton({
-	Name = "Materialze Animation Start",
+	Name = "code rotted",
 	Callback = function()
 		local player = game.Players.LocalPlayer
 		local character = player.Character or player.CharacterAdded:Wait()
@@ -147,7 +147,7 @@ local StartButton = MiscTab:CreateButton({
 	end,
 })
 local BoxerButton = MiscTab:CreateButton({
-	Name = "Boxer Animation Idle (RESET TO STOP)",
+	Name = "does not work",
 	Callback = function()
 		local player = game.Players.LocalPlayer
 		local character = player.Character or player.CharacterAdded:Wait()
